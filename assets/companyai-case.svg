@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236" role="img" aria-labelledby="title description">
+  <title id="title">Profit after tax across three documents</title>
+  <desc id="description">Fictional 2025-26 review. Financial statements and board report both normalize to 62.50 lakh rupees. The auditor report shows 62.00 lakh rupees. Difference 50,000 rupees.</desc>
+  <rect width="840" height="236" rx="8" fill="#102b2a"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="26" y="35" fill="#aedbd2" font-size="16">CompanyAI  /  Fictional review  /  FY 2025-26</text>
+    <text x="26" y="78" fill="white" font-size="30" font-weight="650">Profit after tax</text>
+    <text x="815" y="76" fill="#ffdc93" font-size="23" font-weight="600" text-anchor="end">INR 50,000 difference</text>
+    <path d="M26 96H814" stroke="#567672"/>
+    <g font-size="18" fill="#d3e5e0">
+      <text x="26" y="128">Financial statements</text><text x="313" y="128">Board's Report</text><text x="578" y="128">Auditor's Report</text>
+    </g>
+    <g font-size="28" font-weight="650" fill="white">
+      <text x="26" y="168">62.50 lakh</text><text x="313" y="168">6,250 thousand</text><text x="578" y="168">0.620 crore</text>
+    </g>
+    <g font-size="17" fill="#aedbd2">
+      <text x="26" y="204">INR 6,250,000</text><text x="313" y="204">INR 6,250,000</text><text x="578" y="204" fill="#ffdc93">INR 6,200,000</text>
+    </g>
+  </g>
+</svg>
