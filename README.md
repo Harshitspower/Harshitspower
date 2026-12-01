@@ -25,4 +25,6 @@ The CompanyAI repository pairs a production code excerpt with a synthetic case. 
 
 ## Daily verification
 
+[![Latest dated engineering check and daily case difference. Open the evidence desk for current results.](https://harshitspower.github.io/Harshitspower/daily-brief.svg)](https://harshitspower.github.io/Harshitspower/#checks)
+
 Every morning a hosted workflow reruns the four projects and generates a new fictional case. On the evidence desk you can switch reporting periods, download the three source files and inspect the exact revisions that passed. [Read the maintainer](./agent/README.md) · [View run history](https://github.com/Harshitspower/Harshitspower/actions/workflows/portfolio.yml).

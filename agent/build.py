@@ -83,6 +83,25 @@ def assemble_case(repo, folder, local_date, daily):
     return report
 
 
+def write_daily_card(path, data):
+    finding = max(data["cases"]["daily"]["findings"], key=lambda item: item["period"])
+    amounts = [Decimal(row["amount_in_rupees"]) for row in finding["evidence"]]
+    gap = max(amounts) - min(amounts)
+    count = len(data["projects"])
+    path.write_text(f'''<svg xmlns="http://www.w3.org/2000/svg" width="840" height="112" viewBox="0 0 840 112" role="img" aria-labelledby="title">
+  <title id="title">Daily verification {data["day"]}. {count} projects passed. Today's fictional case has a difference of INR {gap:,.0f}.</title>
+  <rect width="840" height="112" rx="6" fill="#173a36"/>
+  <g font-family="system-ui,sans-serif" fill="#c9e6d9" font-size="17">
+    <text x="22" y="36">Daily verification · {data["day"]} IST</text>
+    <text x="490" y="36">Fictional case · Profit after tax</text>
+  </g>
+  <g font-family="system-ui,sans-serif" fill="white" font-size="26" font-weight="600">
+    <text x="22" y="81">{count} projects passed</text>
+    <text x="490" y="81">INR {gap:,.0f} difference</text>
+  </g>
+</svg>''', encoding="utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, required=True)
@@ -100,6 +119,7 @@ def main():
     data = {"verified": now.isoformat(timespec="seconds"), "day": day.isoformat(), "projects": projects,
             "cases": cases, "run": os.environ.get("GITHUB_RUN_ID", "")}
     (out / "snapshot.json").write_text(json.dumps(data, indent=2), encoding="utf-8")
+    write_daily_card(out / "daily-brief.svg", data)
 
 
 if __name__ == "__main__":
