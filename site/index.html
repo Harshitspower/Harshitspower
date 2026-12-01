@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a fictional financial review across three source documents and inspect the latest portfolio verification.">
+  <meta name="theme-color" content="#173a36">
+  <title>CompanyAI Evidence Desk | Harshit</title>
+  <link rel="stylesheet" href="./style.css"><script type="module" src="./desk.js"></script>
+</head>
+<body>
+  <header><div class="wrap mast"><a href="./" class="brand"><span class="mark" aria-hidden="true">H</span> Harshit <span class="muted">/ Engineering</span></a><nav><a href="#checks">Daily checks</a><a href="https://github.com/Harshitspower">GitHub ↗</a></nav></div></header>
+  <main class="wrap">
+    <div class="heading"><p class="kicker">CompanyAI · Document intelligence</p><h1>Evidence desk</h1>
+    <p class="intro">Compare profit after tax across a financial statement, a Board’s Report and an Auditor’s Report. Each figure links back to a fictional source file.</p></div>
+    <p id="load" role="status">Loading verified evidence…</p>
+    <noscript>Enable JavaScript to explore the documents. <a href="./daily/findings.json">Open the latest daily findings</a>.</noscript>
+    <div id="desk" hidden>
+      <div class="toolbar"><div class="switch" aria-label="Example case"><button type="button" id="daily" aria-pressed="true">Daily case</button><button type="button" id="flagship" aria-pressed="false">Flagship case</button></div><label>Financial year <select id="period"></select></label></div>
+      <section class="result" aria-live="polite"><div><p id="case-id" class="kicker"></p><h2>Profit after tax</h2><span class="badge" id="status"></span></div><div class="gap"><p>Difference across sources</p><strong id="difference"></strong></div></section>
+      <div class="section-head"><h2>Source evidence</h2><a id="json" href="./daily/findings.json">View JSON ↗</a></div>
+      <div class="table-scroll" tabindex="0" aria-label="Source evidence table"><table><thead><tr><th>Document</th><th>As reported</th><th>Normalized INR</th><th>Source location</th></tr></thead><tbody id="evidence"></tbody></table></div>
+      <section id="checks"><div class="section-head"><h2>Engineering checks</h2><a id="run" href="https://github.com/Harshitspower/Harshitspower/actions">Run log ↗</a></div><p id="verified"></p><ul id="projects"></ul></section>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="https://github.com/Harshitspower/companyai-document-intelligence/blob/main/docs/architecture.md">System architecture ↗</a><a href="https://github.com/Harshitspower/Harshitspower/tree/main/agent">How the daily checks work ↗</a></div></footer>
+</body></html>

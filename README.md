@@ -2,6 +2,8 @@
 
 I build software for finance and compliance teams at ComplyRelax. My work covers three questions that come up when a document reaches a reviewer: **Where did this figure come from? Which source supports the answer? What did the request cost?**
 
+**[Open the live evidence desk](https://harshitspower.github.io/Harshitspower/)** · [Latest engineering checks](https://harshitspower.github.io/Harshitspower/#checks)
+
 ## CompanyAI in practice
 
 Two reports can agree while displaying completely different numbers. In this three-document example, the financial statements and Board's Report agree after unit conversion. The Auditor's Report differs by **INR 50,000**. Open the case to generate the Office files, inspect the cited cells, and rerun the comparison.
@@ -20,3 +22,7 @@ Two reports can agree while displaying completely different numbers. In this thr
 | [Streamed Review Client](https://github.com/Harshitspower/streamed-review-client) · JavaScript | Replay a report stream in seven-byte chunks. See how progress, partial text, interruption and completion appear to the client. |
 
 The CompanyAI repository pairs a production code excerpt with a synthetic case. The three engineering labs are standalone reference implementations. Each project includes a command to reproduce its example and a GitHub Actions workflow to verify the code.
+
+## Daily verification
+
+Every morning a hosted workflow reruns the four projects and generates a new fictional case. On the evidence desk you can switch reporting periods, download the three source files and inspect the exact revisions that passed. [Read the maintainer](./agent/README.md) · [View run history](https://github.com/Harshitspower/Harshitspower/actions/workflows/portfolio.yml).
